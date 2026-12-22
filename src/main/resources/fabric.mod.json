@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"ricca","version":"1.0.0","name":"Ricca Essentials","environment":"client",
+"entrypoints":{"client":["dev.ricca.Ricca"]},"mixins":["ricca.mixins.json"],
+"depends":{"fabricloader":">=0.18.1","minecraft":"1.21.11","fabric-api":"*"}}

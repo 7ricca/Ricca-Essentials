@@ -1,0 +1,2 @@
+{"required":true,"package":"dev.ricca.mixin","compatibilityLevel":"JAVA_21",
+"client":["DropMixin","SlotMixin","ItemScaleMixin","TotemMixin"],"injectors":{"defaultRequire":1}}
